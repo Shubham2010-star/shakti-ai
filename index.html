@@ -1,0 +1,15 @@
+print("🤖 Shakti AI start")
+
+while True:
+    cmd = input("Tum: ").lower()
+
+    if cmd == "time":
+        import datetime
+        print(datetime.datetime.now().strftime("%H:%M"))
+
+    elif cmd == "exit":
+        print("Bye")
+        break
+
+    else:
+        print("Samajh nahi aaya")
